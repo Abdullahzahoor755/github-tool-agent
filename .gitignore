@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+/build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+
+# Tooling caches and coverage
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets and local configuration (keep the template)
+.env
+.env.*
+!.env.example
+
+# Runtime state: SQLite databases, sources, sandboxes, build cache
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+data/sandboxes/
+
+# Local scratch artifacts
+scratch/
+tmp/
+*.log
+*.local.json
+.claude/settings.local.json
+.DS_Store
+
+# Internal notes (kept locally, not published)
+/CONTEXT.md
+/SOUL.md
+/backend.md
+/sandbox docker context.md

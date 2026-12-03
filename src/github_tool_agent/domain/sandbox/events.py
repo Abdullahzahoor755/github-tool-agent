@@ -1,0 +1,22 @@
+SANDBOX_EVENT_NAMES = frozenset(
+    {
+        "SandboxCreationRequested",
+        "SandboxValidationStarted",
+        "SandboxPolicyResolved",
+        "SandboxWorkspacePrepared",
+        "SandboxRuntimeCreated",
+        "SandboxVerificationStarted",
+        "SandboxReady",
+        "SandboxStartRequested",
+        "SandboxStarted",
+        "SandboxStopRequested",
+        "SandboxStopped",
+        "SandboxDestructionStarted",
+        "SandboxDestroyed",
+        "SandboxPolicyBlocked",
+        "SandboxCreationFailed",
+        "SandboxCleanupFailed",
+        "SandboxExpired",
+        "SandboxReconciled",
+    }
+)

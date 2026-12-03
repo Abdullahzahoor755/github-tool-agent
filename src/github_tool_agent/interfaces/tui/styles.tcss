@@ -1,0 +1,219 @@
+Screen {
+    background: #0b151e;
+    color: #e2e8f0;
+    layout: vertical;
+}
+
+#main-workspace {
+    height: 1fr;
+    width: 100%;
+    align: center middle;
+    padding: 1 2;
+}
+
+#main-workspace.chat-active {
+    align: left top;
+}
+
+#home-hero {
+    width: 100%;
+    max-width: 92;
+    height: auto;
+    align: center middle;
+    margin-bottom: 1;
+}
+
+#home-logo {
+    width: auto;
+    text-align: center;
+    margin-bottom: 2;
+}
+
+#chat-stream {
+    display: none;
+    height: 1fr;
+    width: 100%;
+    padding: 0 2 1 2;
+    scrollbar-background: #0b151e;
+    scrollbar-color: #1e3346;
+    scrollbar-color-hover: #2dd4bf;
+}
+
+#chat-stream.visible {
+    display: block;
+}
+
+#composer-anchor {
+    width: 100%;
+    max-width: 92;
+    height: auto;
+    align: center bottom;
+}
+
+#main-workspace.chat-active #composer-anchor {
+    max-width: 100%;
+    padding: 0 2;
+}
+
+#slash-menu {
+    display: none;
+    width: 100%;
+    max-height: 14;
+    background: #132230;
+    border: tall #1e3a52;
+    border-left: thick #2dd4bf;
+    margin-bottom: 1;
+    padding: 0 1;
+}
+
+#slash-menu.visible {
+    display: block;
+}
+
+.slash-item {
+    width: 100%;
+    height: auto;
+    padding: 0 1;
+    color: #e2e8f0;
+}
+
+.slash-item.selected {
+    background: #1b3246;
+    color: #2dd4bf;
+    text-style: bold;
+}
+
+#prompt-box {
+    width: 100%;
+    height: auto;
+}
+
+#prompt-card {
+    width: 100%;
+    height: auto;
+    background: #132230;
+    border-left: thick #2dd4bf;
+    padding: 1 2;
+}
+
+#prompt-input {
+    width: 100%;
+    background: #132230;
+    border: none;
+    color: #e2e8f0;
+    padding: 0;
+}
+
+#prompt-input:focus {
+    border: none;
+}
+
+#prompt-status-line {
+    width: 100%;
+    height: auto;
+    margin-top: 1;
+    color: #64748b;
+}
+
+#shortcut-hints {
+    width: 100%;
+    text-align: right;
+    color: #64748b;
+    margin-top: 1;
+    padding-right: 1;
+}
+
+#footer-bar {
+    height: 1;
+    width: 100%;
+    background: #081017;
+    color: #64748b;
+    padding: 0 2;
+    layout: horizontal;
+}
+
+#footer-left {
+    width: 1fr;
+    color: #64748b;
+}
+
+#footer-right {
+    width: auto;
+    text-align: right;
+    color: #64748b;
+}
+
+.chat-card {
+    width: 100%;
+    height: auto;
+    background: #132230;
+    border-left: thick #38bdf8;
+    padding: 1 2;
+    margin-bottom: 1;
+}
+
+.user-card {
+    border-left: thick #2dd4bf;
+    background: #10202e;
+}
+
+.status-card {
+    border-left: thick #64748b;
+    background: #0f1b26;
+}
+
+.error-card {
+    border-left: thick #ef4444;
+    background: #1f141a;
+}
+
+.card-title {
+    text-style: bold;
+    color: #38bdf8;
+    margin-bottom: 1;
+}
+
+.card-meta {
+    color: #64748b;
+}
+
+.action-row {
+    width: 100%;
+    height: auto;
+    margin-top: 1;
+    layout: horizontal;
+}
+
+.action-btn {
+    margin-right: 1;
+    background: #1b3246;
+    color: #e2e8f0;
+    border: none;
+}
+
+.action-btn:hover {
+    background: #2dd4bf;
+    color: #0b151e;
+}
+
+.approve-btn {
+    background: #0f3b36;
+    color: #2dd4bf;
+}
+
+.reject-btn {
+    background: #3b1720;
+    color: #fca5a5;
+}
+
+SplashScreen {
+    background: #050b10;
+    align: center middle;
+}
+
+#splash-art {
+    width: auto;
+    height: auto;
+    text-align: center;
+    content-align: center middle;
+}
